@@ -11,4 +11,4 @@
 ### Reference
 - [[GBA-Technical-Reference|GBA Technical Reference]]
 - [[Ghidra-Setup|Ghidra Setup]]
-- [[Research-Report|Research Report]] *(historical)*
+

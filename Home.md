@@ -11,7 +11,7 @@
 ## Reference
 - **[GBA Technical Reference](GBA-Technical-Reference)** — Hardware specs, memory map, address translation, rendering pipeline
 - **[Ghidra Setup](Ghidra-Setup)** — Install, load ROM, MCP config, annotation workflow
-- **[Research Report](Research-Report)** *(historical)* — High-level RE methodology
+
 
 ---
 
