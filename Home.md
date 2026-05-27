@@ -1,1 +1,20 @@
-Welcome to the yugiohgx-da wiki!
+# Yu-Gi-Oh! GX Duel Academy — Reverse Engineering Wiki
+
+## Card System
+- **[Card Data Structure](Card-Data-Structure)** — Bit-packed stats table (ATK, DEF, level, type, attribute, spell/trap subtypes), lookup CLI
+- **[Card Effect System](Card-Effect-System)** — Effect dispatch tables, state machines (duel screen, phases, battle, effect resolution), card-specific handler table
+- **[Card Pile Format](Card-Pile-Format)** — 4bpp tiled background format for deck/card-selection UI
+
+## Game Systems
+- **[Exam Database](Exam-Database)** — Exam question structure, template strings with `$XXXX`/`%N`/`^NNN` placeholders
+
+## Strategy & Reference
+- **[Research Report](Research-Report)** — High-level RE methodology: string tracing, memory architecture, UI system decomposition
+
+---
+
+### Quick Links
+- **ROM**: `ygogxda.gba` (32MB)
+- **Toolchain**: `uv run ygogxda <command>`
+- **Tests**: `uv run python3 -m unittest discover -s tests -v`
+- **Ghidra MCP**: `http://127.0.0.1:8080/`

@@ -1,0 +1,12 @@
+## [[Home]]
+
+### Card System
+- [[Card-Data-Structure|Card Data Structure]]
+- [[Card-Effect-System|Card Effect System]]
+- [[Card-Pile-Format|Card Pile Format]]
+
+### Game Systems
+- [[Exam-Database|Exam Database]]
+
+### Reference
+- [[Research-Report|Research Report]]
