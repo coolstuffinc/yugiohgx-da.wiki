@@ -14,7 +14,9 @@
 ---
 
 ### Quick Links
-- **ROM**: `ygogxda.gba` (32MB)
-- **Toolchain**: `uv run ygogxda <command>`
-- **Tests**: `uv run python3 -m unittest discover -s tests -v`
-- **Ghidra MCP**: `http://127.0.0.1:8080/`
+- [GitHub Repository](https://github.com/coolstuffinc/yugiohgx-da)
+- [Issues / Bug Reports](https://github.com/coolstuffinc/yugiohgx-da/issues)
+- [ROM: `ygogxda.gba`](https://github.com/coolstuffinc/yugiohgx-da) (32MB, not included)
+- Toolchain: `uv run ygogxda <command>`
+- Tests: `uv run python3 -m unittest discover -s tests -v`
+- Ghidra MCP: `http://127.0.0.1:8080/`
