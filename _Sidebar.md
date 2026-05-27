@@ -9,4 +9,5 @@
 - [[Exam-Database|Exam Database]]
 
 ### Reference
+- [[Ghidra-Setup|Ghidra Setup]]
 - [[Research-Report|Research Report]]
