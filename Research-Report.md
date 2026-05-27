@@ -1,3 +1,7 @@
+> **⚠️ Historical artifact — factual data has been distilled into [[GBA-Technical-Reference|GBA Technical Reference]].**  
+> The memory map table below contains errors (card bitmaps at wrong address, duplicate entries).  
+> See [GBA Technical Reference](GBA-Technical-Reference) for verified facts, or [Card Data Structure](Card-Data-Structure) for the decoded stats table.
+
 # Unpacking the Binary: A Reverse Engineer's Guide to Yu-Gi-Oh! GX: Duel Academy's Memory, UI, and Strings
 
 This report provides a comprehensive analysis of the Game Boy Advance title *Yu-Gi-Oh! GX: Duel Academy*, with a specific focus on generating actionable intelligence for its decompilation. The investigation synthesizes information from project documentation, agent guidance, supplementary research on GBA hardware, and community knowledge about the game's structure. The primary objective is to identify and detail the game's internal organization, particularly concerning user interface structures, string usage, memory layouts, and code organization, thereby providing a clear roadmap for reverse engineers aiming to annotate and reconstruct the source code. All findings are strictly derived from the provided context blocks and are cited accordingly.
