@@ -16,6 +16,19 @@
 
 > **Note**: If Ghidra asks about "Analysis", let it run the initial auto-analysis. It will identify most function boundaries automatically.
 
+## Syncing to the Python Toolchain
+
+The project maintains a local snapshot of all Ghidra function names (named + `FUN_*`) in `src/ygogxda/data/ghidra_functions.json`, exposed via the `ygogxda ghidra` CLI.
+
+```sh
+uv run ygogxda ghidra stats      # Show naming coverage stats
+uv run ygogxda ghidra lookup 0x0805A754   # Look up function name by address
+uv run ygogxda ghidra sync             # Pull latest from Ghidra HTTP server
+uv run ygogxda ghidra sync --url http://localhost:8080  # Custom server URL
+```
+
+Run `sync` after any Ghidra rename session to keep the local JSON up to date.
+
 ## Ghidra MCP Server
 
 This project uses [GhidraMCP](https://github.com/LAB02-Research/GhidraMCP) to annotate functions programmatically.
