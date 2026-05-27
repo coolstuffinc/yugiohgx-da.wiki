@@ -10,5 +10,6 @@
 
 ### Reference
 - [[GBA-Technical-Reference|GBA Technical Reference]]
+- [[Reverse-Engineering-Strategy|Reverse Engineering Strategy]]
 - [[Ghidra-Setup|Ghidra Setup]]
 
