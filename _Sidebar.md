@@ -5,7 +5,7 @@
 - [[Card-Effect-System|Card Effect System]]
 - [[Card-Pack-System|Card Pack System]]
 - [[Card-Pile-Format|Card Pile Format]]
-- [[Passwords|Password System]]
+- [[Passwords|Passwords]]
 
 ### Game Systems
 - [[Exam-Database|Exam Database]]
