@@ -3,6 +3,7 @@
 ### Card System
 - [[Card-Data-Structure|Card Data Structure]]
 - [[Card-Effect-System|Card Effect System]]
+- [[Card-Pack-System|Card Pack System]]
 - [[Card-Pile-Format|Card Pile Format]]
 - [[Passwords|Password System]]
 
@@ -12,7 +13,6 @@
 - [[Monster-Record-System|Monster Record System]]
 - [[Rank-and-Dorm-System|Rank and Dorm System]]
 - [[Duel-Field-Rendering|Duel Field Rendering]]
-
 
 ### Reference
 - [[GBA-Technical-Reference|GBA Technical Reference]]
